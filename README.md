@@ -160,6 +160,12 @@
   <a href="https://packagist.org/packages/kiri4tanker/k4t.indexnow">
     <img src="https://img.shields.io/badge/kiri4tanker%2Fk4t.indexnow-IndexNow%20for%20Bitrix-F28D1A?style=for-the-badge&logo=packagist&logoColor=white" alt="kiri4tanker/k4t.indexnow — IndexNow для Bitrix"/>
   </a>
+  <a href="https://packagist.org/packages/kiri4tanker/k4t.indexnow">
+    <img src="https://img.shields.io/packagist/v/kiri4tanker/k4t.indexnow?style=for-the-badge&logo=packagist&logoColor=white" alt="Packagist Version"/>
+  </a>
+  <a href="https://packagist.org/packages/kiri4tanker/k4t.indexnow">
+    <img src="https://img.shields.io/packagist/dt/kiri4tanker/k4t.indexnow?style=for-the-badge" alt="Packagist Downloads"/>
+  </a>
 </p>
 
 <p align="center" style="margin-top: 1rem;">
