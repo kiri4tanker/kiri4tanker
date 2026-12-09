@@ -140,12 +140,6 @@
 
 <p align="center">
   <a href="https://packagist.org/packages/kiri4tanker/k4t.docs">
-    <img src="https://img.shields.io/badge/composer%20require-kiri4tanker%2Fk4t.docs-885630?style=for-the-badge&logo=composer&logoColor=white" alt="composer require kiri4tanker/k4t.docs"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://packagist.org/packages/kiri4tanker/k4t.docs">
     <img src="https://img.shields.io/badge/kiri4tanker%2Fk4t.docs-Swagger%20for%20Bitrix-6BA539?style=for-the-badge&logo=swagger&logoColor=white" alt="kiri4tanker/k4t.docs"/>
   </a>
   <a href="https://packagist.org/packages/kiri4tanker/k4t.docs">
@@ -166,28 +160,6 @@
   <a href="https://packagist.org/packages/kiri4tanker/k4t.indexnow">
     <img src="https://img.shields.io/packagist/dt/kiri4tanker/k4t.indexnow?style=for-the-badge" alt="Packagist Downloads"/>
   </a>
-</p>
-
-<p align="center" style="margin-top: 1rem;">
-  <img src="assets/images/divider.svg" alt="divider"/>
-</p>
-
-### ⭐ **Featured Projects**
-
-<p align="center">
-  <a href="https://github.com/kiri4tanker/bitrix-swagger-docs">
-    <img src="https://img.shields.io/badge/bitrix--swagger--docs-181717?style=for-the-badge&logo=github&logoColor=white" alt="bitrix-swagger-docs"/>
-  </a>
-  <a href="https://github.com/kiri4tanker/bitrix-swagger-docs/stargazers">
-    <img src="https://img.shields.io/github/stars/kiri4tanker/bitrix-swagger-docs?style=for-the-badge&label=Stars&color=8a53ff" alt="bitrix-swagger-docs stars"/>
-  </a>
-  <a href="https://github.com/kiri4tanker/bitrix-swagger-docs/commits/main">
-    <img src="https://img.shields.io/github/last-commit/kiri4tanker/bitrix-swagger-docs?style=for-the-badge&label=Last%20update" alt="bitrix-swagger-docs last update"/>
-  </a>
-</p>
-
-<p align="center" style="color: #FFFFFF;">
-  Open-source набор для генерации Swagger/OpenAPI документации в проектах на Bitrix.
 </p>
 
 <p align="center" style="margin-top: 1rem;">
