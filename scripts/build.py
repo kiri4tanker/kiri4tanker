@@ -285,12 +285,19 @@ def main():
         files[f"{lang}/timeline"] = timeline(t, today)
         files |= {f"{lang}/job-{j[0]}": job(t, j) for j in t["jobs"]}
         files |= {f"{lang}/{n.replace('.', '-')}": package(t, n, m) for n, m in mods.items()}
-        left = stack(t, [("backend", ["*PHP", "SQL", "Python"]), ("cms", ["*" + t["bitrix"], "*D7", "BitrixVM", "WordPress"]),
-                         ("api", ["*REST API", "*Swagger", "*OpenAPI", "Postman"]), (t["data"], ["*MySQL", "*Redis", "PostgreSQL"])], t["main"])
-        right = stack(t, [("devops", ["*Docker", "*GitHub Actions", "CI/CD", "Nginx", "Apache", "Linux"]),
-                          ("frontend", ["JavaScript", "React", "HTML", "CSS", "SCSS", "Webpack", "Vite", "Gulp"]),
-                          (t["tools"], ["*Composer", "*PHPUnit", "Git", "JetBrains"]),
-                          (t["design"], ["Figma", "Photoshop", "Illustrator", "Adobe XD", "Miro"])])
+        # звёздочка: основное, выводится ярким
+        left = stack(t, [
+            ("backend", ["*PHP", "*Laravel", "Symfony", "Python", "SQL"]),
+            ("cms", ["*" + t["bitrix"], "*D7", "BitrixVM", "WordPress"]),
+            ("api", ["*REST API", "*OpenAPI", "*Swagger", "Postman"]),
+            (t["data"], ["*MySQL", "*Redis", "PostgreSQL", "RabbitMQ", "Elasticsearch", "Sphinx"]),
+            (t["design"], ["Figma", "Photoshop", "Illustrator", "Miro"]),
+        ], t["main"])
+        right = stack(t, [
+            ("devops", ["*Docker", "*GitHub Actions", "GitLab CI", "CI/CD", "Nginx", "Apache", "Linux"]),
+            ("frontend", ["*TypeScript", "*React", "Vue", "JavaScript", "HTML", "CSS", "SCSS", "Tailwind CSS", "Vite", "Webpack"]),
+            (t["tools"], ["*PHPUnit", "*PHPStan", "*Claude Code", "Codex", "Composer", "Git", "JetBrains"]),
+        ])
         height = max(left[0], right[0]) - 12
         files[f"{lang}/stack-1"], files[f"{lang}/stack-2"] = (tile(height, b, label) for _, b, label in (left, right))
         half = len(weeks) - 26

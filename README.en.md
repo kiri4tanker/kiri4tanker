@@ -30,8 +30,8 @@
 ### Stack
 
 <p align="center">
-  <img src="assets/en/stack-1.svg" alt="Backend: PHP, SQL, Python. CMS: 1C-Bitrix, D7, BitrixVM, WordPress. API: REST, Swagger, OpenAPI, Postman. Data: MySQL, Redis, PostgreSQL">
-  <img src="assets/en/stack-2.svg" alt="DevOps: Docker, GitHub Actions, CI/CD, Nginx, Apache, Linux. Frontend: JavaScript, React, HTML, CSS, SCSS, Webpack, Vite, Gulp. Tools: Composer, PHPUnit, Git, JetBrains. Design: Figma, Photoshop, Illustrator, Adobe XD, Miro">
+  <img src="assets/en/stack-1.svg" alt="backend: PHP, Laravel, Symfony, Python, SQL; cms: 1C-Bitrix, D7, BitrixVM, WordPress; api: REST API, OpenAPI, Swagger, Postman; data: MySQL, Redis, PostgreSQL, RabbitMQ, Elasticsearch, Sphinx; design: Figma, Photoshop, Illustrator, Miro">
+  <img src="assets/en/stack-2.svg" alt="devops: Docker, GitHub Actions, GitLab CI, CI/CD, Nginx, Apache, Linux; frontend: TypeScript, React, Vue, JavaScript, HTML, CSS, SCSS, Tailwind CSS, Vite, Webpack; tools: PHPUnit, PHPStan, Claude Code, Codex, Composer, Git, JetBrains">
 </p>
 
 ### Activity

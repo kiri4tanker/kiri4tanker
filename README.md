@@ -30,8 +30,8 @@
 ### Стек
 
 <p align="center">
-  <img src="assets/ru/stack-1.svg" alt="Backend: PHP, SQL, Python. CMS: 1С-Битрикс, D7, BitrixVM, WordPress. API: REST, Swagger, OpenAPI, Postman. Данные: MySQL, Redis, PostgreSQL">
-  <img src="assets/ru/stack-2.svg" alt="DevOps: Docker, GitHub Actions, CI/CD, Nginx, Apache, Linux. Frontend: JavaScript, React, HTML, CSS, SCSS, Webpack, Vite, Gulp. Инструменты: Composer, PHPUnit, Git, JetBrains. Дизайн: Figma, Photoshop, Illustrator, Adobe XD, Miro">
+  <img src="assets/ru/stack-1.svg" alt="backend: PHP, Laravel, Symfony, Python, SQL; cms: 1С-Битрикс, D7, BitrixVM, WordPress; api: REST API, OpenAPI, Swagger, Postman; данные: MySQL, Redis, PostgreSQL, RabbitMQ, Elasticsearch, Sphinx; дизайн: Figma, Photoshop, Illustrator, Miro">
+  <img src="assets/ru/stack-2.svg" alt="devops: Docker, GitHub Actions, GitLab CI, CI/CD, Nginx, Apache, Linux; frontend: TypeScript, React, Vue, JavaScript, HTML, CSS, SCSS, Tailwind CSS, Vite, Webpack; инструменты: PHPUnit, PHPStan, Claude Code, Codex, Composer, Git, JetBrains">
 </p>
 
 ### Активность
