@@ -278,7 +278,7 @@ def main():
     weeks = sorted(weeks.items())
     peak = max(1, max(n for _, n in weeks))
 
-    files = {"telegram": link("telegram", "@kiri4tanker"), "email": link("email", "kiri4tankerofficial@gmail.com")}
+    files = {"telegram": link("telegram", "@kiri4tanker"), "email": link("email", "hello@kiri4tanker.ru")}
     for lang, t in L.items():
         rnd = random.Random(4)
         files[f"{lang}/info"] = info(t, year, total, mods, today)

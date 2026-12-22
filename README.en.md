@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://t.me/kiri4tanker"><img src="assets/telegram.svg" alt="Telegram: @kiri4tanker"></a>
-  <a href="mailto:kiri4tankerofficial@gmail.com"><img src="assets/email.svg" alt="Email: kiri4tankerofficial@gmail.com"></a>
+  <a href="mailto:hello@kiri4tanker.ru"><img src="assets/email.svg" alt="Email: hello@kiri4tanker.ru"></a>
 </p>
 
 ### Experience
